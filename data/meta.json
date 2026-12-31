@@ -1,0 +1,23 @@
+{
+  "source": {
+    "repo": "https://github.com/Anduin2017/HowToCook",
+    "name": "程序员做饭指南 HowToCook",
+    "license": "Unlicense",
+    "commit": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "commitDate": "2026-12-28T03:55:09Z"
+  },
+  "recipeCount": 374,
+  "coverCount": 174,
+  "categoryCounts": {
+    "aquatic": 28,
+    "breakfast": 25,
+    "condiment": 10,
+    "dessert": 19,
+    "drink": 23,
+    "meat_dish": 111,
+    "semi-finished": 10,
+    "soup": 24,
+    "staple": 59,
+    "vegetable_dish": 65
+  }
+}
