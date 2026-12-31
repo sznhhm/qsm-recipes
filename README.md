@@ -3,6 +3,8 @@
 一个基于开源菜谱项目 [HowToCook](https://github.com/Anduin2017/HowToCook) 的「每天吃什么」手机 Web App（PWA）。  
 **一套代码，Android / iOS / 鸿蒙都能用**：手机浏览器打开即可，支持「添加到主屏幕」和离线使用。
 
+**在线访问（GitHub Pages）：<https://sznhhm.github.io/qsm-recipes/>**
+
 <img src="icons/icon-192.png" alt="今天吃什么应用图标" width="96" />
 
 ## 界面预览
